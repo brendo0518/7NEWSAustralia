@@ -1,9 +1,25 @@
 [
   {
+    "id": "f1b7a885-ab10-400f-b9fe-ba77977ed512",
+    "date": "2026-12-22T10:59:23.012Z",
+    "status": "published",
+    "featured": true,
+    "title": "Federal Election Campaign Underway as Australians Prepare to Head to the Polls",
+    "summary": "Political parties have officially begun campaigning ahead of the January 2027 federal election, with the Australian Electoral Commission confirming a new voting centre at Customs House.",
+    "category": "Politics",
+    "author": "Chadwick Johnson",
+    "body": "Australia's federal election campaign is officially underway, with political parties beginning their efforts to secure voter support ahead of polling in early January.\n\nThe Australian Electoral Commission (AEC) has confirmed the electoral timetable, with voting scheduled to commence at midday on Saturday, January 2, and conclude at midday on Sunday, January 3.\n\nWrits for the election were issued on Sunday, December 20, with candidate nominations closing at 11:59pm on Monday, December 21.\n\nPolitical parties have already commenced campaigning following the official opening of the campaign period on Tuesday, December 22.\n\nThe election follows a significant leadership change within the Liberal National Party (LNP), with Attorney-General Pxbvgm elected unopposed as party leader following Prime Minister Kragle_2900's decision not to seek re-election.\n\nPxbvgm will lead the LNP into the upcoming election, having identified justice, national security and responsible budgeting as key priorities.\n\nMeanwhile, the AEC has announced that Customs House will serve as the new voting centre, replacing the previous facility at Government Offices.\n\nThe decision was made jointly by AUMade and the AEC, with the change intended to improve accessibility and provide greater opportunities for campaigning.\n\nVoters requiring absentee voting arrangements have until 11:59pm on Friday, January 1, to complete their registration.\n\nThe return of the electoral writ is scheduled for on or before Monday, January 4.\n\nWith campaigning now underway, political parties are expected to spend the coming days promoting their policies, engaging with voters and outlining their respective visions for Australia's future.\n\nAustralians will head to the polls in less than two weeks to determine the composition of the next federal parliament.",
+    "alt": "Image from inside of Parliament House lobby (Source: #development Channel)",
+    "caption": "Image from inside of Parliament House lobby (Source: #development Channel)",
+    "mediaType": "image",
+    "image": "images/08f71ff0-bbee-47f1-935d-69366410586e.png",
+    "permalink": "politics/federal-election-campaign-underway-as-australians-prepare-to-head-to-the-polls-c-f1b7a885-ab10-400f-b9fe-ba77977ed512/"
+  },
+  {
     "id": "a45209e4-3700-41ed-b99b-7673bf55c8a9",
     "date": "2026-12-21T06:17:58.102Z",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "title": "Pxbvgm Elected Liberal National Party Leader Following Kragle's Departure",
     "summary": "The Attorney-General has been elected unopposed as the new leader of the Liberal National Party, just one day before the party's federal election campaign is expected to begin.",
     "category": "Politics",
